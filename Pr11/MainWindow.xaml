@@ -1,0 +1,63 @@
+﻿<Window x:Class="Pr11.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Pr11: Просмотр документов" Height="550" Width="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+       
+        <StackPanel Grid.Row="0" Orientation="Horizontal" VerticalAlignment="Center">
+            <Button Content="Выбрать папку" Click="BtnSelectFolder_Click" 
+                    Padding="10,5" Margin="0,0,15,0" FontWeight="Bold"/>
+
+            <TextBlock Text="Режим:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <ComboBox x:Name="CbRole" Width="120" SelectionChanged="CbRole_SelectionChanged">
+                <ComboBoxItem Content="Гость" IsSelected="True"/>
+                <ComboBoxItem Content="Редактор"/>
+            </ComboBox>
+
+           
+            <Button x:Name="BtnEdit" Content="Редактировать" Click="BtnEdit_Click" 
+                    Padding="8,5" Margin="15,0,5,0" IsEnabled="False"/>
+            <Button x:Name="BtnSave" Content="Сохранить" Click="BtnSave_Click" 
+                    Padding="8,5" Margin="5,0,5,0" IsEnabled="False" Visibility="Collapsed"/>
+            <Button x:Name="BtnCancel" Content="Отмена" Click="BtnCancel_Click" 
+                    Padding="8,5" Margin="5,0,5,0" IsEnabled="False" Visibility="Collapsed"/>
+            <Button x:Name="BtnDelete" Content="Удалить файл" Click="BtnDelete_Click" 
+                    Padding="8,5" Margin="5,0,0,0" IsEnabled="False" Background="#FFE0E0"/>
+
+            <TextBlock x:Name="LblPath" Text="Папка не выбрана" 
+                       VerticalAlignment="Center" Margin="20,0,0,0" Foreground="#555"/>
+        </StackPanel>
+
+        <GroupBox Grid.Row="1" Header="Доступные документы" Margin="0,10,0,10" BorderBrush="#DDD">
+            <ListBox x:Name="LbDocuments" Height="150" SelectionChanged="LbDocuments_SelectionChanged">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" Margin="5">
+                            <TextBlock Text="{Binding FileName}" FontWeight="SemiBold" Width="250"/>
+                            <TextBlock Text="{Binding Extension}" Foreground="Gray" FontSize="12" VerticalAlignment="Bottom"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </GroupBox>
+
+      
+        <GroupBox Grid.Row="2" Header="Содержимое" BorderBrush="#DDD">
+            <TextBox x:Name="TbContent" IsReadOnly="True" TextWrapping="Wrap" 
+                     VerticalScrollBarVisibility="Auto" Padding="10" FontFamily="Consolas" FontSize="13"
+                     AcceptsReturn="True"/>
+        </GroupBox>
+
+ 
+        <Border Grid.Row="3" Background="#FFF0F0F0" Padding="10" Margin="0,10,0,0" CornerRadius="4">
+            <TextBlock x:Name="LblStatus" Text="Готов к работе" Foreground="#333"/>
+        </Border>
+    </Grid>
+</Window>

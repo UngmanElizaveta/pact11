@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Pr11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|d:\\pr11\\pr11\\patterns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|solutionrelative:pr11\\patterns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|d:\\pr11\\pr11\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|solutionrelative:pr11\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|d:\\pr11\\pr11\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|solutionrelative:pr11\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|d:\\pr11\\pr11\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|solutionrelative:pr11\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|d:\\pr11\\pr11\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76FDFCBD-D6D5-4FE0-92EF-BD4C6BCF6611}|Pr11\\Pr11.csproj|solutionrelative:pr11\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Pr11\\Pr11\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Pr11\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Pr11\\Pr11\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Pr11\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:21:54.366Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Pr11\\Pr11\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Pr11\\MainWindow.xaml",
+              "ToolTip": "D:\\Pr11\\Pr11\\MainWindow.xaml",
+              "RelativeToolTip": "Pr11\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-23T05:21:58.98Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Patterns.cs",
+              "DocumentMoniker": "D:\\Pr11\\Pr11\\Patterns.cs",
+              "RelativeDocumentMoniker": "Pr11\\Patterns.cs",
+              "ToolTip": "D:\\Pr11\\Pr11\\Patterns.cs",
+              "RelativeToolTip": "Pr11\\Patterns.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAwJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:29:07.381Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Pr11\\Pr11\\App.xaml",
+              "RelativeDocumentMoniker": "Pr11\\App.xaml",
+              "ToolTip": "D:\\Pr11\\Pr11\\App.xaml",
+              "RelativeToolTip": "Pr11\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-23T05:40:13.383Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\Pr11\\Pr11\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Pr11\\AssemblyInfo.cs",
+              "ToolTip": "D:\\Pr11\\Pr11\\AssemblyInfo.cs",
+              "RelativeToolTip": "Pr11\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:40:09.556Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
